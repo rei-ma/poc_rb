@@ -1,0 +1,20 @@
+name: clip-agent
+channels:
+  - pytorch
+  - nvidia
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pytorch
+  - torchvision
+  - pip
+  - pip:
+      - open_clip_torch
+      - pillow
+      - pandas
+      - numpy
+      - tqdm
+      - pydantic
+
+  - opencv-python
+  - torch
